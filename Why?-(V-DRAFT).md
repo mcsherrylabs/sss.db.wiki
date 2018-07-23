@@ -1,5 +1,3 @@
-# Why? (V DRAFT)
-
 There exists Doobie for pure functional access, scalike for basic jdbc wrapping and [everything in between](https://medium.com/@takezoe/database-access-libraries-in-scala-7aa7590aa3db). 
 
 ## Why sss.db?
