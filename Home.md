@@ -1,3 +1,5 @@
+## Why? (V DRAFT)
+
 There exists Doobie for pure functional access, scalike for basic jdbc wrapping and [everything in between](https://medium.com/@takezoe/database-access-libraries-in-scala-7aa7590aa3db). 
 
 ## Why sss.db?
@@ -15,15 +17,15 @@ Or
 ```
 val db = Db()
 val allDomainObjs = for {
-      name <- tableNames
+      name <- tableNames // salary tables are named after each month!
       table = db.table(name)
       rows <- table.toPaged(300)
       row  <- rows
-      if(row[Int](idCol) == 1 || row[Int](idCol) == 9)
+      if(row[Long](salaryCol) > 100000)
     } yield (row -> Domain(row))
 ```
 
-So sss.db is the result of adding the minimum amount of functionality needed at the time and it's evolved on a unique path to support blockchain applications. 
+So sss.db is the result of adding the minimum amount of functionality needed at the time and it's evolved on a unique path to support blockchain applications in particular the manipulation of Blobs and byte arrays. 
 
 ## Query
 
