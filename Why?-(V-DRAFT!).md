@@ -34,11 +34,11 @@ only operations are instantly available
 
 def select(sql: String): Query 
 
-db.select("SELECT name, age from EMPLOYEE")
+val query = db.select("SELECT name, age from EMPLOYEE")
 
 ``` 
 
-filter, find, foreach, flatMap, apply, get are all available. Query provides an imperfect but useful bridge between the world of sql resultsets and the FilterMonadic trait (via Seq).
+filter, find, foreach, flatMap, apply, get and many more are all available on the query instance. Query provides an imperfect but useful bridge between the world of sql resultsets and the FilterMonadic trait (via Seq).
 
 ## View 
 A View extends a Query and also provides some utility methods such as count and max.
